@@ -1,0 +1,53 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+
+  /* background-color: #242424; */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  background-color: white;
+  color: black
+}
+
+.compo-1 {
+  
+  color: black;
+  text-align: center;
+  background-color: bisque;
+  height: 20vh;
+  border: 2px solid black;
+}
+
+.compo-2 {
+  color: black;
+  margin-top: 2vh;
+  text-align: center;
+  background-color: aquamarine;
+  height: 50vh;
+  border: 2px solid black;
+}
+
+.error-msg {
+  color: red;
+  text-align: center;
+  border: 1px solid red;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.header {
+  color: black;
+  text-align: center;
+  /* border: 1px solid red; */
+  font-size: 22px;
+  font-weight: bold;
+}
